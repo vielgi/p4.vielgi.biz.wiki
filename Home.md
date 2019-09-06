@@ -1,6 +1,6 @@
 Welcome to the p4.vielgi.biz wiki!
 
-link to [[test]]
+link to [[test page]]
 
 
 	- [x] Write the press release
